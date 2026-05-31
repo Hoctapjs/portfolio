@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huynh Thanh Son — Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Huynh Thanh Son — Backend Developer specializing in C# .NET and Odoo." />
+
+  <!-- Fonts: Poppins (geometric headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo">HTS</a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#hero"     data-en="Home"     data-vi="Trang chủ">Home</a>
+      <a href="#about"    data-en="About"    data-vi="Giới thiệu">About</a>
+      <a href="#projects" data-en="Projects" data-vi="Dự án">Projects</a>
+      <a href="#contact"  data-en="Contact"  data-vi="Liên hệ">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span data-lang="en" class="is-active">EN</span>
+        <span class="lang-sep">/</span>
+        <span data-lang="vi">VI</span>
+      </button>
+      <button class="nav__burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <span class="orb orb--1"></span>
+      <span class="orb orb--2"></span>
+      <span class="orb orb--3"></span>
+      <div class="particles" id="particles"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow" data-en="W E B &nbsp; D E V E L O P E R" data-vi="L Ậ P &nbsp; T R Ì N H &nbsp; V I Ê N">W E B &nbsp; D E V E L O P E R</p>
+      <h1 class="hero__title">PORTFOLIO</h1>
+      <div class="hero__meta">
+        <span class="hero__name">HUYNH THANH SON</span>
+        <span class="hero__year">2026</span>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <span data-en="Scroll" data-vi="Cuộn xuống">Scroll</span>
+      <i></i>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT ("Hello!") ===================== -->
+  <section class="about" id="about">
+    <div class="about__inner">
+
+      <!-- Left: portrait -->
+      <div class="about__photo">
+        <div class="photo-frame" id="photoFrame">
+          <!-- Replace the gradient with your photo: put it in assets/photo.jpg
+               and add <img src="assets/photo.jpg" alt="Huynh Thanh Son"> here -->
+          <div class="photo-placeholder">
+            <span>HTS</span>
+            <small data-en="Add your photo →&#10;assets/photo.jpg" data-vi="Thêm ảnh của bạn →&#10;assets/photo.jpg">Add your photo</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center: hello + education -->
+      <div class="about__main">
+        <div class="about__hello">
+          <h2 data-en="Hello!" data-vi="Xin chào!">Hello!</h2>
+          <span class="about__mascot" aria-hidden="true">&lt;/&gt;</span>
+        </div>
+        <p class="about__intro"
+           data-en="My name is Huynh Thanh Son. I'm a backend developer specializing in C# .NET and Odoo. I love building robust systems and solving complex business problems. I'm seeking an opportunity to apply and enhance my skills while contributing to innovative projects."
+           data-vi="Mình là Huỳnh Thanh Sơn, lập trình viên backend chuyên về C# .NET và Odoo. Mình thích xây dựng những hệ thống vững chắc và giải quyết các bài toán nghiệp vụ phức tạp. Mong tìm được cơ hội áp dụng & nâng cao kỹ năng, đóng góp cho những dự án sáng tạo.">
+        </p>
+        <p class="about__intro about__intro--small"
+           data-en="Hope you enjoy my portfolio!"
+           data-vi="Hy vọng bạn thích portfolio của mình!">Hope you enjoy my portfolio!</p>
+
+        <h3 class="section-label" data-en="EDUCATION" data-vi="HỌC VẤN">EDUCATION</h3>
+        <div class="about__block">
+          <strong data-en="2022 – 2026 · Ho Chi Minh City University of Industry and Trade"
+                   data-vi="2022 – 2026 · Đại học Công Thương TP.HCM">2022 – 2026 · Ho Chi Minh City University of Industry and Trade</strong>
+          <span data-en="Software Engineering — Distinction, GPA 83% (current). Multiple merit scholarships (60%–100%)."
+                data-vi="Kỹ thuật Phần mềm — Loại Giỏi, GPA 83% (hiện tại). Nhiều học bổng khuyến khích (60%–100%).">Software Engineering — Distinction, GPA 83%.</span>
+        </div>
+      </div>
+
+      <!-- Right: skills + experience -->
+      <div class="about__side">
+        <h3 class="section-label" data-en="SKILLS" data-vi="KỸ NĂNG">SKILLS</h3>
+        <div class="skills-grid">
+          <span class="skill-tile">C#</span>
+          <span class="skill-tile">.NET</span>
+          <span class="skill-tile">Odoo</span>
+          <span class="skill-tile">Py</span>
+          <span class="skill-tile">EF</span>
+          <span class="skill-tile">SQL</span>
+          <span class="skill-tile">JS</span>
+          <span class="skill-tile">PHP</span>
+          <span class="skill-tile">Lar</span>
+          <span class="skill-tile">Git</span>
+          <span class="skill-tile">IIS</span>
+          <span class="skill-tile">API</span>
+        </div>
+
+        <h3 class="section-label" data-en="EXPERIENCE" data-vi="KINH NGHIỆM">EXPERIENCE</h3>
+        <div class="about__block">
+          <strong>03 – 08 / 2025</strong>
+          <span data-en="Development Intern — FPT IS Co., Ltd. (HCMC). Enterprise systems on ASP.NET Zero / Core, approval workflows, Redis, microservices (RabbitMQ / IBM MQ)."
+                data-vi="Thực tập sinh Lập trình — FPT IS Co., Ltd. (HCMC). Hệ thống doanh nghiệp trên ASP.NET Zero / Core, quy trình phê duyệt, Redis, microservices (RabbitMQ / IBM MQ).">Development Intern — FPT IS Co., Ltd.</span>
+        </div>
+        <div class="about__block">
+          <strong data-en="2024 – Present" data-vi="2024 – Hiện tại">2024 – Present</strong>
+          <span data-en="Web Developer — personal & team projects (full-stack, backend focus)."
+                data-vi="Lập trình viên Web — các dự án cá nhân & nhóm (full-stack, thiên backend).">Web Developer — personal & team projects.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact bar -->
+    <div class="about__contacts">
+      <a href="tel:0812727532" class="contact-pill"><i class="ic ic-phone"></i>0812 727 532</a>
+      <a href="mailto:thanhson92tanduc@gmail.com" class="contact-pill"><i class="ic ic-mail"></i>thanhson92tanduc@gmail.com</a>
+      <a href="https://github.com/Hoctapjs" target="_blank" rel="noopener" class="contact-pill"><i class="ic ic-git"></i>github.com/Hoctapjs</a>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS DIVIDER ===================== -->
+  <section class="divider" id="projects">
+    <div class="divider__text">
+      <h2 data-en="PROJECTS" data-vi="DỰ ÁN">PROJECTS</h2>
+      <p data-en="Featured Work" data-vi="Dự án tiêu biểu">Featured Work</p>
+    </div>
+    <div class="divider__feature">
+      <article class="feature-card">
+        <div class="feature-card__thumb thumb-hrm"><span>HRM</span></div>
+        <div class="feature-card__body">
+          <h3>Human Resource Management System</h3>
+          <p class="feature-card__role" data-en="Team Leader &amp; Backend Developer · Team of 3 · 2025"
+             data-vi="Trưởng nhóm &amp; Backend Developer · Nhóm 3 người · 2025">Team Leader &amp; Backend Developer · Team of 3 · 2025</p>
+          <p data-en="A comprehensive HR system for SMEs with a Web Admin portal and Mobile App. Built RESTful APIs on ASP.NET Core 9, automated jobs with HangFire, real-time updates via SignalR, and secured data with JWT &amp; RBAC."
+             data-vi="Hệ thống quản lý nhân sự toàn diện cho doanh nghiệp SME gồm cổng Web Admin và ứng dụng Mobile. Xây dựng RESTful API trên ASP.NET Core 9, tác vụ tự động với HangFire, cập nhật real-time qua SignalR, bảo mật bằng JWT &amp; RBAC.">A comprehensive HR system for SMEs.</p>
+          <div class="tags">
+            <span>ASP.NET Core 9</span><span>SQL Server</span><span>HangFire</span><span>SignalR</span><span>JWT</span>
+          </div>
+          <div class="links">
+            <a href="https://hrmadmin.huynhthanhson.io.vn" target="_blank" rel="noopener" class="btn btn--solid" data-en="Live Demo" data-vi="Xem demo">Live Demo</a>
+            <a href="https://github.com/Hoctapjs/DeTaiQuanLyNhanSu" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS GRID ===================== -->
+  <section class="grid-section">
+    <div class="proj-grid">
+
+      <!-- Keycap -->
+      <article class="proj-card">
+        <div class="proj-card__thumb thumb-keycap"><span>⌨</span></div>
+        <div class="proj-card__body">
+          <div class="proj-card__head">
+            <h3>Online Keycap Store</h3>
+            <span class="proj-card__date">10 – 11 / 2025</span>
+          </div>
+          <p class="proj-card__role" data-en="Team Leader &amp; Backend Developer · Team of 4"
+             data-vi="Trưởng nhóm &amp; Backend Developer · Nhóm 4 người">Team Leader &amp; Backend Developer · Team of 4</p>
+          <p data-en="A B2C e-commerce platform for mechanical keyboards &amp; keycaps, handling complex product variants and strict inventory movements, split into client-shopping and admin back-office subsystems."
+             data-vi="Nền tảng thương mại điện tử B2C cho bàn phím cơ &amp; keycap, xử lý biến thể sản phẩm phức tạp và quản lý xuất nhập kho chặt chẽ, tách thành hệ mua sắm cho khách và back-office cho admin.">A B2C e-commerce platform for mechanical keyboards.</p>
+          <div class="tags"><span>PHP</span><span>Laravel</span><span>MariaDB</span><span>Blade</span></div>
+          <div class="links">
+            <a href="https://itkeycap.huynhthanhson.io.vn" target="_blank" rel="noopener" class="btn btn--solid" data-en="Live Demo" data-vi="Xem demo">Live Demo</a>
+            <a href="https://github.com/Hoctapjs/KeyCapStore_PHP" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book Recommendation -->
+      <article class="proj-card">
+        <div class="proj-card__thumb thumb-book"><span>📚</span></div>
+        <div class="proj-card__body">
+          <div class="proj-card__head">
+            <h3>Intelligent Book Recommendation</h3>
+            <span class="proj-card__date">06 – 07 / 2025</span>
+          </div>
+          <p class="proj-card__role" data-en="Team Leader &amp; Backend Developer · Team of 3"
+             data-vi="Trưởng nhóm &amp; Backend Developer · Nhóm 3 người">Team Leader &amp; Backend Developer · Team of 3</p>
+          <p data-en="An intelligent bookstore integrating data mining: the Apriori algorithm suggests related books from purchase history, with Pearson/ANOVA behaviour analysis and an AI support chatbot."
+             data-vi="Nhà sách thông minh tích hợp khai phá dữ liệu: thuật toán Apriori gợi ý sách liên quan từ lịch sử mua hàng, phân tích hành vi bằng Pearson/ANOVA và chatbot AI hỗ trợ khách hàng.">An intelligent bookstore integrating data mining.</p>
+          <div class="tags"><span>ASP.NET MVC</span><span>SQL Server</span><span>Apriori</span><span>Chart.js</span></div>
+          <div class="links">
+            <a href="https://booksaw.huynhthanhson.io.vn" target="_blank" rel="noopener" class="btn btn--solid" data-en="Live Demo" data-vi="Xem demo">Live Demo</a>
+            <a href="https://github.com/Hoctapjs/WebBanSach" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Food Ordering -->
+      <article class="proj-card">
+        <div class="proj-card__thumb thumb-food"><span>☕</span></div>
+        <div class="proj-card__body">
+          <div class="proj-card__head">
+            <h3>Online Food Ordering</h3>
+            <span class="proj-card__date">11 – 12 / 2024</span>
+          </div>
+          <p class="proj-card__role" data-en="Backend Developer · Team of 4"
+             data-vi="Backend Developer · Nhóm 4 người">Backend Developer · Team of 4</p>
+          <p data-en="A B2C food-ordering platform with real-time order tracking, a responsive storefront, and an admin panel for orders and inventory. Built on EF Code-First with the repository pattern."
+             data-vi="Nền tảng đặt món B2C với theo dõi đơn hàng real-time, giao diện responsive cho khách và trang quản trị đơn hàng/kho. Xây dựng theo EF Code-First với repository pattern.">A B2C food-ordering platform with real-time tracking.</p>
+          <div class="tags"><span>ASP.NET MVC</span><span>SQL Server</span><span>EF Core</span><span>LINQ</span></div>
+          <div class="links">
+            <a href="https://caphe.huynhthanhson.io.vn" target="_blank" rel="noopener" class="btn btn--solid" data-en="Live Demo" data-vi="Xem demo">Live Demo</a>
+            <a href="https://github.com/Hoctapjs/LapTrinhWeb" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tech stack summary card -->
+      <article class="proj-card proj-card--stack">
+        <div class="proj-card__body">
+          <h3 data-en="Tech Stack" data-vi="Công nghệ">Tech Stack</h3>
+          <p class="proj-card__role" data-en="Tools I work with daily" data-vi="Công cụ mình dùng hằng ngày">Tools I work with daily</p>
+          <div class="stack-list">
+            <div><span data-en="Languages" data-vi="Ngôn ngữ">Languages</span><b>C# .NET · Python · JavaScript · PHP · SQL</b></div>
+            <div><span data-en="Frameworks" data-vi="Framework">Frameworks</span><b>ASP.NET Core/MVC · EF Core · Odoo · Laravel · SignalR</b></div>
+            <div><span data-en="Databases" data-vi="Cơ sở dữ liệu">Databases</span><b>MS SQL Server · MySQL · MariaDB · Redis</b></div>
+            <div><span data-en="DevOps &amp; Tools" data-vi="DevOps &amp; Công cụ">DevOps &amp; Tools</span><b>IIS · Plesk · Git · Postman · HangFire · Serilog</b></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== THANK YOU / CONTACT ===================== -->
+  <section class="thanks" id="contact">
+    <div class="thanks__center">
+      <h2 data-en="THANK YOU!" data-vi="CẢM ƠN!">THANK YOU!</h2>
+      <p data-en="Looking forward to connecting!" data-vi="Rất mong được kết nối!">Looking forward to connecting!</p>
+      <div class="thanks__cta">
+        <a href="mailto:thanhson92tanduc@gmail.com" class="btn btn--solid" data-en="Email Me" data-vi="Gửi email">Email Me</a>
+        <a href="https://github.com/Hoctapjs" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+      </div>
+    </div>
+    <div class="thanks__footer">
+      <strong>HUYNH THANH SON</strong>
+      <ul>
+        <li><i class="ic ic-phone"></i>0812 727 532</li>
+        <li><i class="ic ic-mail"></i>thanhson92tanduc@gmail.com</li>
+        <li><i class="ic ic-git"></i>github.com/Hoctapjs</li>
+      </ul>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
